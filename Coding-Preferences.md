@@ -1,3 +1,15 @@
-1. C is preferred over C++
+- C is preferred over C++
 
-2. File Headers
+- Put comments above the item they relate to
+
+- Use // for comments
+
+- File Headers
+/*********************************************
+  Header information
+**********************************************/
+
+- Section Header
+//============================================//
+//==================Header====================//
+//============================================//
