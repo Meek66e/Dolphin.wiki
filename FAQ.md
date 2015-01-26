@@ -1,0 +1,2 @@
+##Why Dolphin?
+Because this firmware is a splinter of Marlin we felt it was important to pick a name of another salt water animal that best represented our design goals for this firmware. We decided on Dolphin since they are slightly smaller than Marlin (We want to reduce firmware size) & is more capable of interacting with humans (We want to make the firmware more user friendly).
