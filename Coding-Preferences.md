@@ -4,6 +4,8 @@
 
 - Use // for comments
 
+- Indent 2 spaces for items in a function
+
 - File Headers
 
 /*********************************************
