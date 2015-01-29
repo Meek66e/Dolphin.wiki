@@ -1,6 +1,6 @@
 - C is preferred over C++
 
-- Put comments above the item they relate to
+- Put comments above the item they relate too
 
 - Use // for comments
 
@@ -14,9 +14,12 @@
 
 **********************************************/
 
-
 - Section Header
 
 //============================================//
 //==================Header====================//
 //============================================//
+
+-Sub-section Header
+
+//==================Header====================//
